@@ -1,0 +1,19 @@
+Project Name: GamePulse News
+
+Overview:
+GamePulse News is an online gaming news portal designed to provide gamers with the latest gaming news, esports updates, game reviews, and upcoming game release information.
+
+Target Audience:
+Gamers, esports enthusiasts, streamers, and gaming communities.
+
+Objective:
+To create a gaming news platform that delivers accurate and up-to-date gaming content in an organized and user-friendly manner.
+
+Key Features:
+- Latest Gaming News
+- Game Reviews
+- Esports Updates
+- Upcoming Game Releases
+- Search Functionality
+- Newsletter Subscription
+- Contact Page
